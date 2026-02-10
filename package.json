@@ -5,6 +5,7 @@
     "start": "n8n"
   },
   "dependencies": {
-    "n8n": "^1.77.0"
+    "n8n": "latest"
   }
 }
+
